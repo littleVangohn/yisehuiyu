@@ -1,0 +1,53 @@
+# Godot local/editor cache
+.godot/
+
+# Godot export output
+export/
+exports/
+build/
+builds/
+dist/
+*.pck
+*.exe
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.app
+*.x86_64
+*.arm64
+*.zip
+
+# Keep Godot source import metadata
+!.import
+!*.import
+!*.uid
+
+# Local editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Duplicate/source archive in this project
+assets/audio.zip
+# Do not upload game assets
+assets/
+

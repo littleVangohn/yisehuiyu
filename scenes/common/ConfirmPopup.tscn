@@ -1,0 +1,5 @@
+[gd_scene format=3]
+
+[node name="ConfirmPopup" type="ConfirmationDialog"]
+title = "确认"
+dialog_text = "确认操作？"

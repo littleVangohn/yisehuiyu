@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[node name="TopBar" type="HBoxContainer"]
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "标题占位"
